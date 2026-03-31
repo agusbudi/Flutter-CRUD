@@ -14,6 +14,11 @@ This project is a practical demonstration of **CRUD (Create, Read, Update, Delet
 
 ## 🛠 Technical Concepts Explored
 
+### 📖 How to use this for Teaching
+- **The CRUD Cycle:** Use the `createNote`, `updateNote`, and `deleteNote` methods in `notes_page.dart` to show how data moves from the UI to the Database.
+- **Controller Management:** Point out how `TextEditingController` is used to capture data and then `.clear()` is called to reset the form.
+- **State Rebuilds:** Explain why we use `context.watch` to listen for database changes so the UI updates automatically.
+
 This project serves as a practical example for the following Flutter concepts:
 
 ### 1. State Management with Provider
@@ -29,7 +34,6 @@ The app uses the `Provider` package to handle app state efficiently:
 ### 3. Lifecycle Management
 - **`initState()`**: Demonstrates how to trigger an initial data fetch (`readNotes()`) when the widget is first loaded into the tree.
 
-
 ## 📂 Getting Started
 1. **Clone the repository:**
    ```bash
@@ -38,9 +42,5 @@ The app uses the `Provider` package to handle app state efficiently:
 2. **Install dependencies:**
    ```bash
    flutter pub get
-   ```
-3. **Run the app:**
-   ```bash
-   flutter run
-
+   
 *Developed as part of a Flutter Teaching Module to explore CRUD operations.*
