@@ -33,14 +33,5 @@ The app uses the `Provider` package to handle app state efficiently:
 
 ### 3. Lifecycle Management
 - **`initState()`**: Demonstrates how to trigger an initial data fetch (`readNotes()`) when the widget is first loaded into the tree.
-
-## 📂 Getting Started
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/agusbudi/Flutter-CRUD.git
-   ```
-2. **Install dependencies:**
-   ```bash
-   flutter pub get
    
 *Developed as part of a Flutter Teaching Module to explore CRUD operations.*
